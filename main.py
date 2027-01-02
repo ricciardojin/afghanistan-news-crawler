@@ -10,9 +10,10 @@ from search import Search
 def main():
     search = Search(
         Khaama(),
-        ["چین", "چين"],
+        ["چین","چين"],
         "2022-01-01",
         "2026-12-31",
+        True,
     )
 
     articles = search.search()

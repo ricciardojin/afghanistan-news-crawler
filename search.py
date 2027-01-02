@@ -16,7 +16,7 @@ class Search:
             articles = self.media.crawl(keyword, self.start_time, self.end_time, self.is_pashto)
             for article in articles:
                 if self.is_pashto:
-                    self.media.pashto(article)
+                    self.media.pashto()
                 if article.url not in urls:
                     urls.add(article.url)
                     results.append(article)
